@@ -1,5 +1,5 @@
 # Concentric Chess
-
+ 
 Concentric Chess is a browser based multiplayer chess platform for two original board variants: **Concentric Chess**, played on 72 cells arranged in rings, and **Archimedean Chess**, played on a spiral board. Create an account to play online, challenge another player, join matchmaking, or start a local game.
 
 **Live demo:** [capstone.mrvillage.dev](https://capstone.mrvillage.dev/)
